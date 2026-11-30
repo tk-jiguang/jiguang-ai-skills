@@ -1,6 +1,6 @@
 # 爆款拆解输出示例
 
-> 这是 `jiguang-viral-breakdown` 对仓库里的演示成片（[demo-en.mp4](../../docs/media/demo-en.mp4)，虚构商品、AI 生成）跑真实拆解接口得到的原样结果，2026-11 实测扣 0.38 积分、约 1 分钟完成。
+> 这是 `jiguang-viral-breakdown` 对仓库里的演示成片（[demo-en.mp4](https://cdn.jsdelivr.net/gh/tk-jiguang/jiguang-ai-skills@main/docs/media/demo-en.mp4)，虚构商品、AI 生成）跑真实拆解接口得到的原样结果，2026-11 实测扣 0.38 积分、约 1 分钟完成。
 
 # 爆款拆解｜痛点提问开场，演示便携搅拌机一键操作，配合参数卡片和户外场景促成下单。
 

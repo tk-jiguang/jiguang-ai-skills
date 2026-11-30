@@ -1,6 +1,6 @@
 # 换品改写输出示例
 
-> 照着上面的拆解，用 `jiguang-viral-remake` 把结构套到一件开衫（虚构商品）上：`--language en --seconds 10 --strength balanced`，改写不扣积分。再用 `render-plan` 交给视频模型出片，得到 [remake-cardigan.mp4](../../docs/media/remake-cardigan.mp4)（2026-11 实测 2 积分）。
+> 照着上面的拆解，用 `jiguang-viral-remake` 把结构套到一件开衫（虚构商品）上：`--language en --seconds 10 --strength balanced`，改写不扣积分。再用 `render-plan` 交给视频模型出片，得到 [remake-cardigan.mp4](https://cdn.jsdelivr.net/gh/tk-jiguang/jiguang-ai-skills@main/docs/media/remake-cardigan.mp4)（2026-11 实测 2 积分）。
 
 卖点（只用这些，不编别的）：Oversized relaxed fit / Chunky cable-knit texture / Wooden buttons and two patch pockets
 

@@ -17,9 +17,9 @@
 
 <table>
 <tr>
-<td align="center"><img src="docs/media/demo-zh.webp" width="250" alt="中文带货成片"><br><sub>中文配音版 · <a href="docs/media/demo-zh.mp4">MP4</a></sub></td>
-<td align="center"><img src="docs/media/demo-en.webp" width="250" alt="English demo"><br><sub>English voice-over · <a href="docs/media/demo-en.mp4">MP4</a></sub></td>
-<td align="center"><img src="docs/media/remake-cardigan.webp" width="250" alt="爆款复刻"><br><sub>照着左边的结构给开衫复刻 · <a href="docs/media/remake-cardigan.mp4">MP4</a></sub></td>
+<td align="center"><img src="docs/media/demo-zh.webp" width="250" alt="中文带货成片"><br><sub>中文配音版 · <a href="https://cdn.jsdelivr.net/gh/tk-jiguang/jiguang-ai-skills@main/docs/media/demo-zh.mp4">MP4</a></sub></td>
+<td align="center"><img src="docs/media/demo-en.webp" width="250" alt="English demo"><br><sub>English voice-over · <a href="https://cdn.jsdelivr.net/gh/tk-jiguang/jiguang-ai-skills@main/docs/media/demo-en.mp4">MP4</a></sub></td>
+<td align="center"><img src="docs/media/remake-cardigan.webp" width="250" alt="爆款复刻"><br><sub>照着左边的结构给开衫复刻 · <a href="https://cdn.jsdelivr.net/gh/tk-jiguang/jiguang-ai-skills@main/docs/media/remake-cardigan.mp4">MP4</a></sub></td>
 </tr>
 </table>
 
