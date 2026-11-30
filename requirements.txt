@@ -1,0 +1,5 @@
+# scripts/jiguang.py 只用 Python 标准库，调用极光 AI 不需要安装任何依赖。
+# 下面这些只给本地处理脚本用（成片、导出、白底检测、拼图），另需自行安装 ffmpeg（含 libass）。
+pillow>=10
+numpy>=1.24
+edge-tts>=6.1

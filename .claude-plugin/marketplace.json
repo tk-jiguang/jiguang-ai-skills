@@ -1,0 +1,36 @@
+{
+  "name": "jiguang-ai-skills",
+  "owner": {
+    "name": "tk-jiguang",
+    "url": "https://github.com/tk-jiguang"
+  },
+  "metadata": {
+    "description": "15 ecommerce image & video Agent Skills powered by Jiguang AI: viral video breakdown and remake, image-to-video, white-background main images, listing image sets, detail pages, promo posters, local video assembly and platform export.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "jiguang-ai-skills",
+      "description": "极光 AI 电商图片 / 视频 Skills：爆款拆解复刻、主图视频、白底主图、主图套图、详情页、促销海报、本地成片与平台导出。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/jiguang-ai",
+        "./skills/jiguang-viral-breakdown",
+        "./skills/jiguang-viral-remake",
+        "./skills/jiguang-hook-3s-script",
+        "./skills/jiguang-selling-point-storyboard",
+        "./skills/jiguang-image-to-video",
+        "./skills/jiguang-video-assemble",
+        "./skills/jiguang-platform-export",
+        "./skills/jiguang-white-bg-main-image",
+        "./skills/jiguang-main-image-set",
+        "./skills/jiguang-lifestyle-scene",
+        "./skills/jiguang-model-try-on",
+        "./skills/jiguang-detail-page",
+        "./skills/jiguang-promo-poster",
+        "./skills/jiguang-batch-image-edit"
+      ]
+    }
+  ]
+}
