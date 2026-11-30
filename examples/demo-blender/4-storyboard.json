@@ -1,0 +1,58 @@
+{
+ "title": "随行榨汁杯 · 15 秒带货演示（虚构商品）",
+ "voice": "zh-CN-XiaoxiaoNeural",
+ "rate": "+8%",
+ "bgm": "auto",
+ "tag": "AI 生成演示 · 虚构商品",
+ "tag_en": "AI-generated demo · fictional product",
+ "shots": [
+  {
+   "video": "clips/clip-hook.mp4",
+   "transition": "slideup",
+   "line": "想喝新鲜果昔，又懒得洗大榨汁机？",
+   "sub": "想喝果昔，又懒得**洗机器**？",
+   "title": "随手一杯果昔",
+   "line_en": "Craving a fresh smoothie but hate cleaning a big blender?",
+   "sub_en": "Hate cleaning a **big blender**?",
+   "title_en": "Smoothie anywhere"
+  },
+  {
+   "video": "clips/clip-blend.mp4",
+   "transition": "fade",
+   "line": "水果放进去，按一下就好。",
+   "sub": "水果放进去|按一下就好",
+   "line_en": "Drop in your fruit and press once.",
+   "sub_en": "Drop in fruit|**press once**"
+  },
+  {
+   "image": "out/03-benefits.jpg",
+   "fit": "blur",
+   "motion": "zoom_in",
+   "transition": "slideleft",
+   "line": "Type-C 充电，杯子装得下三百八十毫升。",
+   "sub": "Type-C 充电|**380 ml** 大杯",
+   "line_en": "It charges over USB-C and holds 380 milliliters.",
+   "sub_en": "USB-C charging|**380 ml** cup"
+  },
+  {
+   "video": "clips/clip-hero.mp4",
+   "transition": "fade",
+   "line": "轻轻一只，放进包里就能带走。",
+   "sub": "轻巧随行|**放包就走**",
+   "line_en": "Light enough to toss in your bag.",
+   "sub_en": "Light enough|for **any bag**"
+  },
+  {
+   "image": "out/06-poster.jpg",
+   "fit": "blur",
+   "motion": "zoom_in",
+   "min": 3.0,
+   "line": "想要同款，点下方链接看看。",
+   "sub": "",
+   "cta": "点击下方链接 ›",
+   "line_en": "Tap the link below to grab yours.",
+   "sub_en": "",
+   "cta_en": "Shop now ›"
+  }
+ ]
+}

@@ -70,7 +70,7 @@ PRODUCT IDENTITY LOCK (do not change):
 | 尺寸 | 最长边 ≥1000px 才能放大查看，建议 1600–2000px；1:1 |
 | 服装 | 真人模特站姿或平铺；不能用人台、衣架 |
 
-- TikTok Shop：建议白底或浅色干净背景，1:1 或 3:4，最短边 ≥540px；AI 生成内容要按平台要求在后台开启 AIGC 标注，部分类目不允许全 AI 合成的主图。
+- TikTok Shop：主图要纯白背景、正方形、每张至少 600×600（建议 800×800 以上），不加文字 / Logo / 边框 / 水印，要真实商品照片、不能用数字渲染图；AI 生成内容要按平台要求开启 AIGC 标注。以 Seller Center 当前政策为准。
 - 速卖通 / Temu：纯白底、1:1；Temu 对批量相似图有重复铺货检测，同款多链接的主图要有足够差异。
 - Shopee / Walmart / eBay：和亚马逊做法接近，用同一张图，按平台比例裁切即可。
 
@@ -157,6 +157,14 @@ python3 scripts/check_main_image.py out/main.png --fix out/main-fixed.png
 | 阴影太重像脏边 | 改成 `very subtle contact shadow only directly under the product` |
 | 商品颜色和实物不一样 | 锁里写颜色名和色值，追加 `match the reference colour exactly` |
 | 用户要的是场景图 / 卖点图 | 换用 `jiguang-lifestyle-scene` 或 `jiguang-main-image-set` |
+
+## 效果示例
+
+<img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/input-blender.webp" width="240"> → <img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/01-white-main.webp" width="240">
+
+左：手机随手拍；右：极光出的白底主图，`check_main_image.py` 检查通过（白底 100%、商品占 91.6%）。
+
+<sub>虚构商品，画面均为 AI 生成，卖点仅作演示。</sub>
 
 ## 致谢
 

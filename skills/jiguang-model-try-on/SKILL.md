@@ -146,6 +146,12 @@ python3 scripts/make_grid.py out/01-front.png out/02-three-quarter.png out/03-si
 | 手指畸形 | 手插兜、自然垂下，或让手在画面边缘 |
 | 用户想用某个明星或网红的脸 | 拒绝，改用 AI 虚拟模特 |
 
+## 效果示例
+
+<img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/showcase-try-on.webp" width="560">
+
+<sub>虚构商品，画面均为 AI 生成，卖点仅作演示。</sub>
+
 ## 致谢
 
 本 skill 的方法参考并改编自以下 MIT 许可的开源项目，出图改为调用极光 AI：

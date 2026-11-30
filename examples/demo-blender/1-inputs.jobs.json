@@ -1,0 +1,20 @@
+[
+ {
+  "name": "input-blender",
+  "model": "gpt-image-2.6",
+  "params": {
+   "aspect_ratio": "1:1",
+   "resolution": "2K"
+  },
+  "prompt": "Casual smartphone photo of a portable personal blender bottle standing on a kitchen counter next to a cutting board. The blender: matte sage-green cylindrical cup with a frosted translucent body, white base with one round power button and a small USB-C port, flip-top lid with a carry loop, about 20 cm tall. No logo, no brand name, no text anywhere. Slightly uneven home lighting, realistic amateur product snapshot, 1:1."
+ },
+ {
+  "name": "input-cardigan",
+  "model": "gpt-image-2.6",
+  "params": {
+   "aspect_ratio": "1:1",
+   "resolution": "2K"
+  },
+  "prompt": "Flat lay smartphone photo of a women's oversized cream-colored chunky cable-knit cardigan with five wooden buttons and two front patch pockets, laid on a light wooden floor. No logo, no label visible, no text. Natural daylight from a window, realistic amateur product snapshot, 1:1."
+ }
+]

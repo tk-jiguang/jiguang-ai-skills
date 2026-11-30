@@ -141,6 +141,12 @@ python3 scripts/crop_to_modules.py out/banner-a.png --size 3000x600 --out out/ba
 | 横幅裁切后字被切掉 | 文字放中间 80%；按最接近目标的比例出图再裁 |
 | 用户想放「好评截图」「星级评分」 | 只能用真实评价并经用户确认，不能生成假评价 |
 
+## 效果示例
+
+<img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/06-poster.webp" width="220">
+
+<sub>虚构商品，画面均为 AI 生成，卖点仅作演示。</sub>
+
 ## 致谢
 
 本 skill 的方法参考并改编自以下 MIT 许可的开源项目，出图改为调用极光 AI：

@@ -1,0 +1,122 @@
+[
+ {
+  "name": "01-white-main",
+  "images": [
+   "../../docs/media/input-blender.webp"
+  ],
+  "params": {
+   "aspect_ratio": "1:1",
+   "resolution": "2K"
+  },
+  "prompt": "Keep the exact blender from the reference photo and only replace the background with pure white #FFFFFF. Product upright, centered, front view, filling about 85% of the frame height. Even soft studio lighting, faint natural contact shadow only. No props, no text, no watermark, no border. Match product color, material and details from the reference exactly.",
+  "model": "gpt-image-2.6"
+ },
+ {
+  "name": "02-scene",
+  "images": [
+   "../../docs/media/input-blender.webp"
+  ],
+  "params": {
+   "aspect_ratio": "1:1",
+   "resolution": "2K"
+  },
+  "prompt": "[STYLE LOCK] Palette: sage green #9DB4A0, warm white #F7F5F0, light oak wood. Soft diffused daylight from the left, clean minimal composition, modern sans-serif typography in dark charcoal. Product identity: match the reference blender exactly - matte sage-green flip-top lid with carry loop, frosted translucent cup, white base with one round button and USB-C port, no logo, no brand name. [/STYLE LOCK]\nLifestyle scene: the blender filled with a pink strawberry-mango smoothie on a sunny outdoor picnic table, a gym towel and fresh cut fruit beside it, morning light, shallow depth of field, product sharp and clearly visible in the foreground. No text.",
+  "model": "gpt-image-2.6"
+ },
+ {
+  "name": "03-benefits",
+  "images": [
+   "../../docs/media/input-blender.webp"
+  ],
+  "params": {
+   "aspect_ratio": "1:1",
+   "resolution": "2K"
+  },
+  "prompt": "[STYLE LOCK] Palette: sage green #9DB4A0, warm white #F7F5F0, light oak wood. Soft diffused daylight from the left, clean minimal composition, modern sans-serif typography in dark charcoal. Product identity: match the reference blender exactly - matte sage-green flip-top lid with carry loop, frosted translucent cup, white base with one round button and USB-C port, no logo, no brand name. [/STYLE LOCK]\nSelling-point infographic for an ecommerce listing. The blender on the right on a warm white background. On the left, headline (exact): \"Blend Anywhere\". Below it three short lines with simple line icons (exact text): \"USB-C Rechargeable\", \"6 Stainless Blades\", \"380 ml Cup\". Large readable text, generous spacing. Spell all text exactly as given; no other text.",
+  "model": "gpt-image-2.6"
+ },
+ {
+  "name": "04-detail",
+  "images": [
+   "../../docs/media/input-blender.webp"
+  ],
+  "params": {
+   "aspect_ratio": "1:1",
+   "resolution": "2K"
+  },
+  "prompt": "[STYLE LOCK] Palette: sage green #9DB4A0, warm white #F7F5F0, light oak wood. Soft diffused daylight from the left, clean minimal composition, modern sans-serif typography in dark charcoal. Product identity: match the reference blender exactly - matte sage-green flip-top lid with carry loop, frosted translucent cup, white base with one round button and USB-C port, no logo, no brand name. [/STYLE LOCK]\nMacro close-up detail shot of the blender: the six stainless steel blades inside the frosted cup and the white base with its round button, crisp texture, water droplets, soft side light. No text.",
+  "model": "gpt-image-2.6"
+ },
+ {
+  "name": "05-size",
+  "images": [
+   "../../docs/media/input-blender.webp"
+  ],
+  "params": {
+   "aspect_ratio": "1:1",
+   "resolution": "2K"
+  },
+  "prompt": "[STYLE LOCK] Palette: sage green #9DB4A0, warm white #F7F5F0, light oak wood. Soft diffused daylight from the left, clean minimal composition, modern sans-serif typography in dark charcoal. Product identity: match the reference blender exactly - matte sage-green flip-top lid with carry loop, frosted translucent cup, white base with one round button and USB-C port, no logo, no brand name. [/STYLE LOCK]\nSize chart image: the blender front view centered on a warm white background with thin charcoal dimension lines. Height label (exact): \"20 cm\". Width label (exact): \"7 cm\". A small hand silhouette next to it for scale. Spell all text exactly as given; no other text.",
+  "model": "gpt-image-2.6"
+ },
+ {
+  "name": "06-poster",
+  "images": [
+   "../../docs/media/input-blender.webp"
+  ],
+  "params": {
+   "aspect_ratio": "3:4",
+   "resolution": "2K"
+  },
+  "prompt": "[STYLE LOCK] Palette: sage green #9DB4A0, warm white #F7F5F0, light oak wood. Soft diffused daylight from the left, clean minimal composition, modern sans-serif typography in dark charcoal. Product identity: match the reference blender exactly - matte sage-green flip-top lid with carry loop, frosted translucent cup, white base with one round button and USB-C port, no logo, no brand name. [/STYLE LOCK]\nSummer promotion poster: the blender with a splash of smoothie and flying strawberry and mango slices, sage green gradient background. Headline (exact): \"SUMMER SMOOTHIE SEASON\". Subline (exact): \"Fresh in 30 seconds\". Bold modern layout, product is the hero. No price, no discount numbers. Spell all text exactly as given; no other text.",
+  "model": "gpt-image-2.6"
+ },
+ {
+  "name": "07-holiday-edit",
+  "images": [
+   "../../docs/media/input-blender.webp"
+  ],
+  "params": {
+   "aspect_ratio": "1:1",
+   "resolution": "2K"
+  },
+  "prompt": "Edit: keep the exact blender from the reference unchanged and place it in a cozy winter holiday setting: snowy window, warm string lights bokeh, a mug of hot cocoa and pine branches on a wooden table. Match product color, material and details exactly. No text, no other brands.",
+  "model": "gpt-image-2.6"
+ },
+ {
+  "name": "08-aplus-banner",
+  "images": [
+   "../../docs/media/input-blender.webp"
+  ],
+  "params": {
+   "aspect_ratio": "16:9",
+   "resolution": "2K"
+  },
+  "prompt": "[STYLE LOCK] Palette: sage green #9DB4A0, warm white #F7F5F0, light oak wood. Soft diffused daylight from the left, clean minimal composition, modern sans-serif typography in dark charcoal. Product identity: match the reference blender exactly - matte sage-green flip-top lid with carry loop, frosted translucent cup, white base with one round button and USB-C port, no logo, no brand name. [/STYLE LOCK]\nAmazon A+ style hero banner, wide layout. Left half: a person's hands pouring a fresh green smoothie from the blender into a glass in a bright kitchen. Right half on warm white: headline (exact): \"Your Smoothie, Your Schedule\" and one line (exact): \"Charge once, blend all week\". Spell all text exactly as given; no other text.",
+  "model": "gpt-image-2.6"
+ },
+ {
+  "name": "09-model-front",
+  "images": [
+   "../../docs/media/input-cardigan.webp"
+  ],
+  "params": {
+   "aspect_ratio": "3:4",
+   "resolution": "2K"
+  },
+  "prompt": "On-model ecommerce photo: an adult female model (AI-generated, not a real person) wearing exactly the cream cable-knit cardigan from the reference, buttoned halfway over a white tee, with straight-leg light blue jeans. Full body, front view, standing naturally, plain light grey studio background, soft even light. Keep the cardigan's cable pattern, wooden buttons, patch pockets and oversized fit identical to the reference. No text, no logo.",
+  "model": "gpt-image-2.6"
+ },
+ {
+  "name": "10-model-street",
+  "images": [
+   "../../docs/media/input-cardigan.webp"
+  ],
+  "params": {
+   "aspect_ratio": "3:4",
+   "resolution": "2K"
+  },
+  "prompt": "Lifestyle on-model photo: an adult female model (AI-generated, not a real person) wearing exactly the cream cable-knit cardigan from the reference, walking on an autumn street with golden leaves, holding a coffee cup, three-quarter view, warm afternoon light, shallow depth of field. Keep the cardigan's cable pattern, wooden buttons, patch pockets and oversized fit identical to the reference. No text, no logo.",
+  "model": "gpt-image-2.6"
+ }
+]

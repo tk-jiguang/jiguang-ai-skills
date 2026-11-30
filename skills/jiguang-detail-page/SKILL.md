@@ -132,6 +132,12 @@ python3 scripts/jiguang.py batch detail.json --yes --wait --download out/
 | 对比图点名了竞品 | 改成「普通款 / 旧款」，中性灰处理 |
 | 用户要主图轮播图 | 换用 `jiguang-main-image-set` |
 
+## 效果示例
+
+<img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/03-benefits.webp" width="200"> <img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/05-size.webp" width="200"> <img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/08-aplus-banner.webp" width="340">
+
+<sub>虚构商品，画面均为 AI 生成，卖点仅作演示。</sub>
+
 ## 致谢
 
 本 skill 的方法参考并改编自以下 MIT 许可的开源项目，出图改为调用极光 AI：

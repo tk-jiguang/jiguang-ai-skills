@@ -150,6 +150,14 @@ Keep the product's shape, colour and logo identical to the reference. No new tex
 | 提示参数组合不支持 | `model <id>` 看 `allowed_combinations`，换时长 / 比例，或换模型 |
 | 想要 1:1 但模型没有 | 换支持 1:1 的模型；或出 9:16 后用 `jiguang-platform-export` 模糊填充导出 1:1 |
 
+## 效果示例
+
+<img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/demo-zh.webp" width="220">
+
+成片里的三段镜头都是用商品图做参考生成的，提示词见 [3-video-clips.jobs.json](https://github.com/tk-jiguang/jiguang-ai-skills/blob/main/examples/demo-blender/3-video-clips.jobs.json)。
+
+<sub>虚构商品，画面均为 AI 生成，卖点仅作演示。</sub>
+
 ## 致谢
 
 - [xianyu110/ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills)（MIT）：`image-to-video-shots` 的商品一致性锁、镜头角色表与提示词模板；`multi-model-shot-prompts` 的通用骨架、运镜词表和按输入模式改写规则；`unboxing-comparison-review` 的开箱 / 对比结构与公平对比规则

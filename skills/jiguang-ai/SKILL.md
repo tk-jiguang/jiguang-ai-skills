@@ -144,6 +144,12 @@ MCP 的 `idempotency_key` 怎么给：按任务内容起一个固定的名字（
 
 更多说明：<https://vi.91jiguang.com/api/v1/agent-guide.md> · 实时价格：<https://vi.91jiguang.com/model-pricing>
 
+## 效果示例
+
+<img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/showcase-listing-set.webp" width="640">
+
+<sub>虚构商品，画面均为 AI 生成，卖点仅作演示。</sub>
+
 ## 致谢
 
 命令行的组织方式参考了 [xianyu110/ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills)（MIT）「每个 skill 自带脚本」的做法。

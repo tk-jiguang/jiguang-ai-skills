@@ -23,6 +23,9 @@ PROMO = ["gptimage2.asia", "tryallapi", "omnimaas", "cloubic", "dlazy", "maynor1
          "apiz.ai", "wzyp.cn", "higgsfield", "muapi"]
 
 
+ATTRIBUTION_NAMES = ["dlazy-ai/ecommerce-skills", "dlazy-ai", "copyright (c) 2026 dlazy"]
+
+
 def skill_dirs():
     return sorted(d for d in os.listdir(SKILLS) if os.path.isfile(os.path.join(SKILLS, d, "SKILL.md")))
 
@@ -131,7 +134,10 @@ class SkillFormat(unittest.TestCase):
                 text = read(path)
                 lowered = text.lower()
                 rel = os.path.relpath(path, ROOT)
-                if rel != "THIRD_PARTY_NOTICES.md":
+                if os.path.basename(rel) != "THIRD_PARTY_NOTICES.md":
+                    # 署名里必须写出来源仓库名，这些不算推广
+                    for allowed in ATTRIBUTION_NAMES:
+                        lowered = lowered.replace(allowed, "")
                     for word in PROMO:
                         self.assertNotIn(word, lowered, "%s 里出现第三方推广 %s" % (rel, word))
                 self.assertIsNone(re.search(r"jg_live_[A-Za-z0-9]{8,}", text), "%s 里像是有真实 Key" % rel)

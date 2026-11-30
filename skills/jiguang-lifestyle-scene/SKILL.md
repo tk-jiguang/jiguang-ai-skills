@@ -131,6 +131,12 @@ python3 scripts/jiguang.py batch scenes.json --yes --wait --download out/
 | 节日道具盖过商品 | 写 `product remains the focal point, props are background only`；节日元素不要染到商品上 |
 | 画面太「AI 感」、太完美 | 加真实质感描述（自然光、轻微杂乱、真实皮肤纹理）；但不能把 AI 图说成真实买家实拍 |
 
+## 效果示例
+
+<img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/02-scene.webp" width="240"> <img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/04-detail.webp" width="240">
+
+<sub>虚构商品，画面均为 AI 生成，卖点仅作演示。</sub>
+
 ## 致谢
 
 本 skill 的方法参考并改编自以下 MIT 许可的开源项目，出图改为调用极光 AI：

@@ -156,6 +156,14 @@ python3 scripts/jiguang.py quote --model <id> --param duration=10 --param aspect
 | 用户觉得太像原片 | 用 B / C / D 模式重写，换钩子、换证明、换场景 |
 | 想加配音字幕 | 出片后交给 `jiguang-video-assemble` |
 
+## 效果示例
+
+<img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/remake-cardigan.webp" width="220">
+
+拆解 → 换成开衫重写镜头表（[clone-plan.md](https://github.com/tk-jiguang/jiguang-ai-skills/blob/main/examples/viral-remake-demo/clone-plan.md)）→ 出片。
+
+<sub>虚构商品，画面均为 AI 生成，卖点仅作演示。</sub>
+
 ## 致谢
 
 - [xianyu110/ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills)（MIT）：`viral-remake` 的三个复刻角度（保守同构 / 换钩子 / 换证明）与映射规则

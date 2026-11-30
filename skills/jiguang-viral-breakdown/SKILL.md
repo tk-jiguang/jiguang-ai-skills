@@ -149,6 +149,12 @@ CTA (13–15s+)    行动号召，留足 3 秒方便点击
 | 口播是空的 | 看 `audio_heard`：false 是没听到声音，请用户确认原片是否有口播，可补转写 |
 | 用户想要「一模一样」 | 说明只复刻结构和节奏；原片画面、配乐、台词有版权，复刻时全部重写 |
 
+## 效果示例
+
+真实拆解输出：[breakdown.md](https://github.com/tk-jiguang/jiguang-ai-skills/blob/main/examples/viral-remake-demo/breakdown.md)
+
+<sub>虚构商品，画面均为 AI 生成，卖点仅作演示。</sub>
+
 ## 致谢
 
 - [xianyu110/ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills)（MIT）：`viral-remake` 的 8 维拆解与 5-beat 节拍

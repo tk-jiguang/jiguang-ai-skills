@@ -140,6 +140,14 @@ python3 scripts/jiguang.py batch jobs.json --yes --wait --download out/edited/
 | 原图比例被改了 | jobs 里的 `aspect_ratio` 按原图选最接近的；模型不支持的比例出图后再裁 |
 | 想把竞品的爆款图换成自己的商品 | 不行（侵权）；只能借鉴版式思路，用 `jiguang-main-image-set` 重新设计 |
 
+## 效果示例
+
+<img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/01-white-main.webp" width="200"> → <img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/07-holiday-edit.webp" width="200">
+
+同一商品换成节日场景，商品保持不变。
+
+<sub>虚构商品，画面均为 AI 生成，卖点仅作演示。</sub>
+
 ## 致谢
 
 本 skill 的方法参考并改编自以下 MIT 许可的开源项目，出图改为调用极光 AI：

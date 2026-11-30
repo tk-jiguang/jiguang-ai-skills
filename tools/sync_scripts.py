@@ -29,6 +29,10 @@ SKILL_SCRIPTS = {
     "jiguang-image-to-video": ["jiguang.py"],
     "jiguang-video-assemble": ["jiguang.py"] + ASSEMBLE,
     "jiguang-platform-export": ["jiguang.py", "export_platform.py", "cover_ab.py"],
+    "jiguang-benchmark-accounts": ["jiguang.py"],
+    "jiguang-ugc-video-ad": ["jiguang.py"],
+    "jiguang-video-prompt-craft": ["jiguang.py"],
+    "jiguang-live-commerce": ["jiguang.py", "live_clip.py"],
     # 图片
     "jiguang-white-bg-main-image": ["jiguang.py", "check_main_image.py"],
     "jiguang-main-image-set": ["jiguang.py", "check_main_image.py"],
@@ -37,6 +41,10 @@ SKILL_SCRIPTS = {
     "jiguang-detail-page": ["jiguang.py", "stitch_long_image.py", "crop_to_modules.py"],
     "jiguang-promo-poster": ["jiguang.py", "crop_to_modules.py"],
     "jiguang-batch-image-edit": ["jiguang.py", "check_main_image.py"],
+    "jiguang-competitor-main-image": ["jiguang.py"],
+    "jiguang-listing-qa": ["jiguang.py", "audit_images.py", "check_main_image.py"],
+    "jiguang-brand-visual-system": ["jiguang.py"],
+    "jiguang-ad-creative-test": ["jiguang.py", "make_grid.py"],
 }
 
 

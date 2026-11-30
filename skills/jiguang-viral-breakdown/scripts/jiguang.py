@@ -141,7 +141,7 @@ _API_OPENER = urllib.request.build_opener(_NoRedirect)
 
 
 def yuan(credits):
-    return "约 ¥%s（按 1 积分≈¥%s 估算，以账户实际为准）" % (_fmt(credits * CREDIT_YUAN), _fmt(CREDIT_YUAN))
+    return "约 ¥%s，按 1 积分≈¥%s 估算，以账户实际为准" % (_fmt(credits * CREDIT_YUAN), _fmt(CREDIT_YUAN))
 
 
 def request_json(method, path, body=None, idempotency_key=None, retries=6, key=None):

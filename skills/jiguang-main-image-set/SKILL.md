@@ -121,7 +121,7 @@ python3 scripts/jiguang.py batch jobs.json --yes --wait --download out/
 - 提示词很长时也可以每项写 `"prompt_file": "prompts/02-scene.txt"` 代替 `prompt`。
 - 已配置 `ai-media` MCP 时，逐张调用 `create_image_generation`（`confirmed: true`、每张固定的 `idempotency_key`）再 `get_generation`。
 - 同一批重新提交不会重复扣费；只想重做某一张，把那一项加 `"variant": 2` 后单独放进新的 jobs 文件。
-- 副图比例：亚马逊、TikTok Shop、Shopee、Temu 用 1:1；淘宝主图 1:1（800×800 以上）；参数名以 `model <id>` 为准。
+- 副图比例：亚马逊、TikTok Shop、Shopee、Temu 用 1:1（TikTok Shop 每张至少 600×600、最多 9 张）；淘宝主图 1:1（800×800 以上）；参数名以 `model <id>` 为准。首图（主图）在 TikTok Shop 同样要纯白底、无文字，卖点文字只放副图。
 
 ## 检查清单
 
@@ -144,6 +144,14 @@ python3 scripts/jiguang.py batch jobs.json --yes --wait --download out/
 | 用户嫌方案太长 | 方案表保留，每格写短；但「确认生成」这一步不能省 |
 | 只有一张商品图 | 靠距离、裁切、场景变化做差异；不要画看不到的背面、接口、内部结构 |
 | 亚马逊 A+ 详情页 | 换用 `jiguang-detail-page` |
+
+## 效果示例
+
+<img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/showcase-listing-set.webp" width="640">
+
+整套提示词（含风格锁）：[2-listing-set.jobs.json](https://github.com/tk-jiguang/jiguang-ai-skills/blob/main/examples/demo-blender/2-listing-set.jobs.json)
+
+<sub>虚构商品，画面均为 AI 生成，卖点仅作演示。</sub>
 
 ## 致谢
 

@@ -159,6 +159,14 @@ python3 scripts/assemble.py storyboard.json --lang th --voice th-TH-PremwadeeNeu
 | 商品被裁掉 | 该镜设 `"fit": "blur"` |
 | 想要 1:1 / 16:9 | `--size 1080x1080` / `--size 1920x1080`，字号自动按比例 |
 
+## 效果示例
+
+<img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/demo-zh.webp" width="220"> <img src="https://raw.githubusercontent.com/tk-jiguang/jiguang-ai-skills/main/docs/media/demo-en.webp" width="220">
+
+同一份 [storyboard](https://github.com/tk-jiguang/jiguang-ai-skills/blob/main/examples/demo-blender/4-storyboard.json) 渲染出中文、英文两版。
+
+<sub>虚构商品，画面均为 AI 生成，卖点仅作演示。</sub>
+
 ## 致谢
 
 - [xianyu110/ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills)（MIT）：`ffmpeg-auto-assemble`、`ai-voiceover-edge-tts`、`subtitles-and-text-effects`、`multilingual-dubbing` 四个 skill 的流程与规则；脚本 `assemble.py`、`tts_edge.py`、`make_subs.py`、`make_bgm.py`、`make_cards.py`、`preview.py` 原样收录

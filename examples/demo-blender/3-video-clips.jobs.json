@@ -1,0 +1,44 @@
+[
+ {
+  "name": "clip-hook",
+  "model": "gemini-omni-1.2-2",
+  "images": [
+   "../../docs/media/input-blender.webp"
+  ],
+  "params": {
+   "mode": "reference",
+   "duration": 6,
+   "aspect_ratio": "9:16",
+   "resolution": "720p"
+  },
+  "prompt": "Handheld phone-camera style vertical video in a bright home kitchen. A young woman (AI-generated character) holds the portable blender up toward the camera with a pleased smile, turns it slightly to show the side, then gives it a gentle shake. Natural daylight, casual UGC feel, no speech. The blender must match the reference exactly: matte sage-green flip-top lid with carry loop, frosted translucent cup, white base with one round button, no logo, no text."
+ },
+ {
+  "name": "clip-blend",
+  "model": "gemini-omni-1.2-2",
+  "images": [
+   "../../docs/media/input-blender.webp"
+  ],
+  "params": {
+   "mode": "reference",
+   "duration": 6,
+   "aspect_ratio": "9:16",
+   "resolution": "720p"
+  },
+  "prompt": "Close-up vertical video on a kitchen counter: a hand drops fresh strawberry and mango chunks into the blender cup, closes the flip-top lid and presses the round button on the base; the fruit swirls and turns into a pink smoothie. Smooth camera, crisp detail, no speech. The blender must match the reference exactly: matte sage-green flip-top lid with carry loop, frosted translucent cup, white base with one round button, no logo, no text."
+ },
+ {
+  "name": "clip-hero",
+  "model": "gemini-omni-1.2-2",
+  "images": [
+   "../../docs/media/02-scene.webp"
+  ],
+  "params": {
+   "mode": "reference",
+   "duration": 6,
+   "aspect_ratio": "9:16",
+   "resolution": "720p"
+  },
+  "prompt": "Vertical product hero shot based on the reference scene: the blender filled with pink smoothie on a sunny outdoor picnic table. Slow cinematic push-in, a soft light sweep moves across the frosted cup, leaves gently moving in the background, the product itself stays still and unchanged. No speech, no text."
+ }
+]
