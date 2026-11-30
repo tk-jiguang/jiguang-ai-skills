@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """极光 AI 命令行：给 Agent Skills 用的图片 / 视频生成客户端。
 
-只用 Python 标准库（3.8+），不需要 pip install。
+只用 Python 标准库（3.9+），不需要 pip install。
 所有扣费操作默认只预览报价，加 --yes 才真正提交。
 
 常用：

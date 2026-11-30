@@ -9,7 +9,7 @@
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-ready-d97757)](#-安装)
 [![Codex](https://img.shields.io/badge/Codex-ready-111111)](#-安装)
 [![Cursor](https://img.shields.io/badge/Cursor-ready-2563eb)](#-安装)
-[![Python](https://img.shields.io/badge/Python-3.8%2B%20stdlib-3776ab)](scripts/jiguang.py)
+[![Python](https://img.shields.io/badge/Python-3.9%2B%20stdlib-3776ab)](scripts/jiguang.py)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 [中文](#中文) · [English](README.en.md) · [Skill 列表](#-skill-列表) · [配置 Key](#-配置-key) · [致谢](#-致谢与许可)
