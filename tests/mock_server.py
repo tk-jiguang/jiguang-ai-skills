@@ -227,7 +227,7 @@ def make_handler(state, base):
             if api == "/breakdowns" and method == "POST":
                 brk = state.next_id("brk_").replace("brk_0", "brk_1")
                 state.breakdowns[brk] = {"id": brk, "object": "breakdown", "status": "processing", "stage": "analyzing",
-                                         "name": body.get("name") or body["video"], "credits": 0.38,
+                                         "name": body.get("name") or body["video"], "credits": 0.19,
                                          "credits_refunded": False, "result": None, "markdown": None, "error": None,
                                          "polls": 0}
                 return self._ok(self._strip(state.breakdowns[brk]), 202)

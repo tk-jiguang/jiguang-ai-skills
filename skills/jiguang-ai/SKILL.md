@@ -94,7 +94,7 @@ metadata:
 | `status <gen_id> [--wait] [--download 目录]` | 查任务、接着等、下载 |
 | `list [--status succeeded]` | 最近的任务 |
 | `upload <文件...>` | 上传本地图片/MP4，得到 `asset_*` |
-| `breakdown 原片.mp4 --yes --wait --out out/brk` | 爆款拆解（0.38 积分），详见 `jiguang-viral-breakdown` |
+| `breakdown 原片.mp4 --yes --wait --out out/brk` | 爆款拆解（0.19 积分），详见 `jiguang-viral-breakdown` |
 | `clone-plan --breakdown brk_… --product-name …` | 照着爆款给自己的商品写镜头表，详见 `jiguang-viral-remake` |
 | `render-plan out/plan.json --model <视频模型>` | 用改写结果出片 |
 

@@ -51,7 +51,7 @@ MIME_BY_EXT = {
 }
 EXT_BY_MIME = {"image/jpeg": ".jpg", "image/jpg": ".jpg", "image/png": ".png", "image/webp": ".webp",
                "image/gif": ".gif", "video/mp4": ".mp4", "video/quicktime": ".mov", "video/webm": ".webm"}
-CREDIT_YUAN = 0.5  # 主站 1 积分≈¥0.5，只用于给用户一个大概的人民币数
+CREDIT_YUAN = 1  # 主站 2026-12-13 起 1 积分 = ¥1（之前 ¥0.5），只用于给用户一个大概的人民币数
 EXIT_API = 2      # 接口返回错误
 EXIT_TASK = 3     # 任务失败 / 超时
 EXIT_USAGE = 4    # 参数或本地文件问题
@@ -1085,7 +1085,7 @@ def cmd_breakdown(args):
     identity = {"video": media_identity(source), "name": args.name}
     key = args.idempotency_key or stable_key("jgb", identity)
     if not args.yes:
-        print("【未提交，预览】爆款拆解 %s，按拆解单价扣积分（当前约 0.38 积分/条，以实际扣费为准；失败自动退回）。"
+        print("【未提交，预览】爆款拆解 %s，按拆解单价扣积分（当前约 0.19 积分/条，以实际扣费为准；失败自动退回）。"
               "确认后加 --yes。" % source)
         return
     body = {"video": source if source.startswith("asset_") else upload_file(source, quiet=args.json)}

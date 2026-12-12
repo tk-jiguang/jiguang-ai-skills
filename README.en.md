@@ -8,7 +8,7 @@ Works with Claude Code, Codex, Cursor and any agent that reads `SKILL.md`. Chine
 |---|---|---|
 | <img src="docs/media/demo-en.webp" width="240"><br><sub>One (AI-simulated) phone photo → 15 s product video ([MP4](https://cdn.jsdelivr.net/gh/tk-jiguang/jiguang-ai-skills@main/docs/media/demo-en.mp4))</sub> | <img src="docs/media/remake-cardigan.webp" width="240"><br><sub>Breakdown of that video, remade for a cardigan ([MP4](https://cdn.jsdelivr.net/gh/tk-jiguang/jiguang-ai-skills@main/docs/media/remake-cardigan.mp4))</sub> | <img src="docs/media/showcase-listing-set.webp" width="360"><br><sub>One photo → a full listing set ([prompts](examples/demo-blender/2-listing-set.jobs.json))</sub> |
 
-All demo media is AI-generated with Jiguang AI for fictional, unbranded products (about 8 credits in total, November 2026). See [examples/demo-blender](examples/demo-blender) to reproduce it.
+All demo media is AI-generated with Jiguang AI for fictional, unbranded products (about 4 credits in total at the current 1 credit = ¥1, measured in November 2026). See [examples/demo-blender](examples/demo-blender) to reproduce it.
 
 ```bash
 npx skills add tk-jiguang/jiguang-ai-skills

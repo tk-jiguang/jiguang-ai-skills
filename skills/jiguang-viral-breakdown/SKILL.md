@@ -1,6 +1,6 @@
 ---
 name: jiguang-viral-breakdown
-description: "爆款拆解：把一条别人的爆款带货短视频（本地 MP4）交给极光 AI 拆解（0.38 积分，失败退回），整理成 8 维拆解表、5-beat 时间轴、可复用/不可复用清单和镜头级拉片表，供复刻、写钩子、做分镜用；没有视频文件时按转写或口述手工拆（不扣费）。Use when the user says 爆款拆解, 拆解视频, 拉片, 对标视频, 分析爆款, 这条为什么爆, 竞品视频分析, 拆一下这个 TikTok/抖音, viral video breakdown, analyze this viral video, shot-by-shot, teardown, why did this video go viral."
+description: "爆款拆解：把一条别人的爆款带货短视频（本地 MP4）交给极光 AI 拆解（0.19 积分，失败退回），整理成 8 维拆解表、5-beat 时间轴、可复用/不可复用清单和镜头级拉片表，供复刻、写钩子、做分镜用；没有视频文件时按转写或口述手工拆（不扣费）。Use when the user says 爆款拆解, 拆解视频, 拉片, 对标视频, 分析爆款, 这条为什么爆, 竞品视频分析, 拆一下这个 TikTok/抖音, viral video breakdown, analyze this viral video, shot-by-shot, teardown, why did this video go viral."
 license: MIT
 metadata:
   author: tk-jiguang
@@ -39,8 +39,8 @@ metadata:
 ## 步骤
 
 1. **确认素材**：本地 MP4 → 走「极光拆解」；只有文字 → 走「手工拆解」。多条视频逐条拆，最后再做横向对比。
-2. **极光拆解（扣 0.38 积分/条）**：
-   1. 先预览：`python3 scripts/jiguang.py breakdown 原片.mp4 --name "保温杯爆款"`，把「扣 0.38 积分、失败退回」告诉用户。
+2. **极光拆解（扣 0.19 积分/条）**：
+   1. 先预览：`python3 scripts/jiguang.py breakdown 原片.mp4 --name "保温杯爆款"`，把「扣 0.19 积分、失败退回」告诉用户。
    2. 用户同意后：`python3 scripts/jiguang.py breakdown 原片.mp4 --name "保温杯爆款" --yes --wait --out out/breakdown/保温杯`
    3. 一般 30–90 秒完成。得到 `out/breakdown/保温杯.json`（结构化结果）和 `.md`（可直接给用户看的拆解稿），记下 `brk_` 编号，复刻要用。
 3. **整理成标准拆解**：用 `result` 的字段填下面的 8 维表、5-beat 时间轴、可复用清单和拉片表（字段对应见 [references/breakdown-template.md](references/breakdown-template.md)）。`audio_heard=false` 表示这次只看了画面没听到声音，口播为空不代表原片不说话，要写进「限制」。
@@ -131,7 +131,7 @@ CTA (13–15s+)    行动号召，留足 3 秒方便点击
 
 ## 检查清单
 
-- [ ] 原片 ≤20MB、≤60 秒、MP4；扣费前告诉了用户 0.38 积分
+- [ ] 原片 ≤20MB、≤60 秒、MP4；扣费前告诉了用户 0.19 积分
 - [ ] 8 维齐全；5-beat 每段都有结论（没有就写「无」）
 - [ ] 不可复用项已标红；没有把原片台词原文当成「可复用」
 - [ ] 写了提取方式、置信度和限制（尤其 `audio_heard=false`）

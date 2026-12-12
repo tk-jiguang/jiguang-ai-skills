@@ -356,7 +356,7 @@ class ViralFlow(CliTestCase):
     def test_breakdown_preview_does_not_upload(self):
         video = self.write("viral.mp4", b"fake mp4")
         out = self.run_cli("breakdown", video).stdout
-        self.assertIn("0.38", out)
+        self.assertIn("0.19", out)
         self.assertEqual(self.server.posts("/uploads"), [])
         self.assertEqual(self.server.posts("/breakdowns"), [])
 
