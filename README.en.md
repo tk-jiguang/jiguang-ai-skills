@@ -29,7 +29,7 @@ npx skills add tk-jiguang/jiguang-ai-skills
 
 3. Agents that already have the Jiguang MCP server (`https://vi.91jiguang.com/api/mcp`) can use its tools instead.
 
-Billing is in credits. Listing models, quoting and checking tasks are free; only generation is charged, and failed tasks are refunded automatically. Live prices: [model pricing](https://vi.91jiguang.com/model-pricing) or `jiguang.py models`.
+Billing is in credits. Listing models, quoting and checking tasks are free; only generation is charged, and failed tasks are refunded automatically. Live prices: [model pricing](https://vi.91jiguang.com/model-pricing); one page per model with live price, limits and success rate: [model catalog](https://vi.91jiguang.com/models) or `jiguang.py models`.
 
 ## How it behaves
 

@@ -220,6 +220,9 @@ python3 -m unittest discover -s tests -v      # 全部打本地模拟接口，�
 ## 🔗 相关
 
 - [极光 AI](https://vi.91jiguang.com)：TikTok 卖家的 AI 图片 / 视频创作工作台，网页里也能用同样的模型
+- [网站上的 Skill](https://vi.91jiguang.com/inspiration/skills)：14 个能在网页里直接做、也能发给 Agent 的玩法，每个都有步骤、资料和真实成片
+- [电商提示词库](https://vi.91jiguang.com/prompts)：四百多条商品图和带货视频提示词，按版式、拍法、节日分好类，不用登录就能复制
+- [模型目录](https://vi.91jiguang.com/models)：每个模型一页，看实时价格、时长和分辨率、近 7 天成功率、调用示例
 - [ai-media-mcp](https://github.com/tk-jiguang/ai-media-mcp)：极光 AI 的远程 MCP 服务和 REST API 接入说明
 - [Agent 接入指南](https://vi.91jiguang.com/api/v1/agent-guide.md)：给 Agent 读的最新接口说明
 
